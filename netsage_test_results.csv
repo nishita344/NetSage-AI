@@ -1,0 +1,31 @@
+case_id,category,expected_fault,ai_root_cause,confidence,mode,match
+1,VLAN,Wrong VLAN,Incorrect VLAN assignment,96,DEMO,True
+2,Gateway,Wrong Gateway,Incorrect default gateway,96,DEMO,True
+3,Interface,Interface Down,Interface is administratively down,98,DEMO,True
+4,Routing,Missing Route,Missing or incorrect route to destination network,95,DEMO,True
+5,DHCP,DHCP Pool/Configuration,DHCP service or address assignment unavailable,93,DEMO,True
+6,DHCP,DHCP Unavailable,DHCP service or address assignment unavailable,97,DEMO,True
+7,DHCP,Wrong DHCP Gateway,Incorrect default gateway,96,DEMO,True
+8,DHCP,Wrong DHCP Excluded Range,Incorrect DHCP excluded address range,94,DEMO,True
+9,DNS,Wrong DNS Server,DNS service unavailable,93,DEMO,True
+10,DNS,DNS Service Unavailable,DNS service unavailable,93,DEMO,True
+11,VLAN/Trunk,Trunk Disabled,Trunk interface is disabled or not operating as a trunk,94,DEMO,True
+12,VLAN/Trunk,Wrong Allowed VLAN,Incorrect VLAN allowed on trunk,97,DEMO,True
+13,Routing,Wrong Static Route Next-Hop,Missing or incorrect route to destination network,95,DEMO,True
+14,Routing,Missing Return Route,Missing or incorrect route to destination network,95,DEMO,True
+15,Routing,Wrong Destination Network,Missing or incorrect route to destination network,95,DEMO,True
+16,OSPF,OSPF Neighbor Failure,OSPF neighbor adjacency failure,94,DEMO,True
+17,OSPF,Wrong OSPF Network,Incorrect OSPF network configuration,94,DEMO,True
+18,OSPF,OSPF Passive Interface,OSPF interface is configured as passive,94,DEMO,True
+19,ACL,ACL Blocks ICMP,Incorrect ACL configuration,93,DEMO,True
+20,ACL,ACL Blocks HTTP,ACL blocks HTTP traffic,94,DEMO,True
+21,ACL,Wrong ACL Source/Destination,Incorrect ACL configuration,93,DEMO,True
+22,ACL,Wrong ACL Interface/Direction,Incorrect ACL configuration,93,DEMO,True
+23,NAT,NAT Inside Missing,Incorrect NAT pool or ACL configuration,97,DEMO,True
+24,NAT,NAT Outside Missing,Incorrect NAT pool or ACL configuration,97,DEMO,True
+25,NAT,Incorrect NAT Pool/ACL,Incorrect NAT pool or ACL configuration,97,DEMO,True
+26,VLAN,Missing VLAN,Required VLAN is missing,97,DEMO,True
+27,VLAN,Wrong Access VLAN,Incorrect VLAN assignment,96,DEMO,True
+28,Wireless,Wrong Wireless SSID,Incorrect wireless SSID,97,DEMO,True
+29,Wireless,Wrong Wireless Password,Incorrect wireless password,97,DEMO,True
+30,Wireless/VLAN,Wrong Wireless VLAN,Incorrect wireless VLAN configuration,97,DEMO,True

@@ -1,0 +1,31 @@
+﻿case_id,category,expected_fault,expected_rule,ai_root_cause,confidence,python_rule,ai_vs_python
+1,VLAN,Wrong VLAN,Wrong VLAN,Incorrect VLAN assignment,96,Wrong VLAN,MATCH
+2,Gateway,Wrong Gateway,Gateway Mismatch,Incorrect default gateway,96,Gateway Mismatch,MATCH
+3,Interface,Interface Down,Interface Down,Interface is administratively down,98,Interface Down,MATCH
+4,Routing,Missing Route,Missing Route,Missing or incorrect route to destination network,95,Missing Route,MATCH
+5,DHCP,DHCP Pool/Configuration,DHCP,DHCP service or address assignment unavailable,93,DHCP,MATCH
+6,DHCP,DHCP Unavailable,DHCP,DHCP service or address assignment unavailable,97,DHCP,MATCH
+7,DHCP,Wrong DHCP Gateway,Gateway Mismatch,Incorrect default gateway,96,Gateway Mismatch,MATCH
+8,DHCP,Wrong DHCP Excluded Range,DHCP,Incorrect DHCP excluded address range,94,DHCP,MATCH
+9,DNS,Wrong DNS Server,DNS,DNS service unavailable,93,DNS,MATCH
+10,DNS,DNS Service Unavailable,DNS,DNS service unavailable,93,DNS,MATCH
+11,VLAN/Trunk,Trunk Disabled,Trunk Disabled,Trunk interface is disabled or not operating as a trunk,94,Trunk Disabled,MATCH
+12,VLAN/Trunk,Wrong Allowed VLAN,Wrong Allowed VLAN,Incorrect VLAN allowed on trunk,97,Wrong Allowed VLAN,MATCH
+13,Routing,Wrong Static Route Next-Hop,Missing Route,Missing or incorrect route to destination network,95,Missing Route,MATCH
+14,Routing,Missing Return Route,Missing Route,Missing or incorrect route to destination network,95,Missing Route,MATCH
+15,Routing,Wrong Destination Network,Missing Route,Missing or incorrect route to destination network,95,Missing Route,MATCH
+16,OSPF,OSPF Neighbor Failure,OSPF,OSPF neighbor adjacency failure,94,OSPF,MATCH
+17,OSPF,Wrong OSPF Network,OSPF,Incorrect OSPF network configuration,94,OSPF,MATCH
+18,OSPF,OSPF Passive Interface,OSPF,OSPF interface is configured as passive,94,OSPF,MATCH
+19,ACL,ACL Blocks ICMP,ACL,Incorrect ACL configuration,93,ACL,MATCH
+20,ACL,ACL Blocks HTTP,ACL,ACL blocks HTTP traffic,94,ACL,MATCH
+21,ACL,Wrong ACL Source/Destination,ACL,Incorrect ACL configuration,93,ACL,MATCH
+22,ACL,Wrong ACL Interface/Direction,ACL,Incorrect ACL configuration,93,ACL,MATCH
+23,NAT,NAT Inside Missing,NAT,Incorrect NAT pool or ACL configuration,97,NAT,MATCH
+24,NAT,NAT Outside Missing,NAT,Incorrect NAT pool or ACL configuration,97,NAT,MATCH
+25,NAT,Incorrect NAT Pool/ACL,NAT,Incorrect NAT pool or ACL configuration,97,NAT,MATCH
+26,VLAN,Missing VLAN,Missing VLAN,Required VLAN is missing,97,Missing VLAN,MATCH
+27,VLAN,Wrong Access VLAN,Wrong VLAN,Incorrect VLAN assignment,96,Wrong VLAN,MATCH
+28,Wireless,Wrong Wireless SSID,Wireless,Incorrect wireless SSID,97,Wireless,MATCH
+29,Wireless,Wrong Wireless Password,Wireless,Incorrect wireless password,97,Wireless,MATCH
+30,Wireless/VLAN,Wrong Wireless VLAN,Wireless,Incorrect wireless VLAN configuration,97,Wireless,MATCH

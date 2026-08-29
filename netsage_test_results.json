@@ -1,0 +1,272 @@
+[
+    {
+        "case_id": "1",
+        "category": "VLAN",
+        "expected_fault": "Wrong VLAN",
+        "ai_root_cause": "Incorrect VLAN assignment",
+        "confidence": 96,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "2",
+        "category": "Gateway",
+        "expected_fault": "Wrong Gateway",
+        "ai_root_cause": "Incorrect default gateway",
+        "confidence": 96,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "3",
+        "category": "Interface",
+        "expected_fault": "Interface Down",
+        "ai_root_cause": "Interface is administratively down",
+        "confidence": 98,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "4",
+        "category": "Routing",
+        "expected_fault": "Missing Route",
+        "ai_root_cause": "Missing or incorrect route to destination network",
+        "confidence": 95,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "5",
+        "category": "DHCP",
+        "expected_fault": "DHCP Pool/Configuration",
+        "ai_root_cause": "DHCP service or address assignment unavailable",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "6",
+        "category": "DHCP",
+        "expected_fault": "DHCP Unavailable",
+        "ai_root_cause": "DHCP service or address assignment unavailable",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "7",
+        "category": "DHCP",
+        "expected_fault": "Wrong DHCP Gateway",
+        "ai_root_cause": "Incorrect default gateway",
+        "confidence": 96,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "8",
+        "category": "DHCP",
+        "expected_fault": "Wrong DHCP Excluded Range",
+        "ai_root_cause": "Incorrect DHCP excluded address range",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "9",
+        "category": "DNS",
+        "expected_fault": "Wrong DNS Server",
+        "ai_root_cause": "DNS service unavailable",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "10",
+        "category": "DNS",
+        "expected_fault": "DNS Service Unavailable",
+        "ai_root_cause": "DNS service unavailable",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "11",
+        "category": "VLAN/Trunk",
+        "expected_fault": "Trunk Disabled",
+        "ai_root_cause": "Trunk interface is disabled or not operating as a trunk",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "12",
+        "category": "VLAN/Trunk",
+        "expected_fault": "Wrong Allowed VLAN",
+        "ai_root_cause": "Incorrect VLAN allowed on trunk",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "13",
+        "category": "Routing",
+        "expected_fault": "Wrong Static Route Next-Hop",
+        "ai_root_cause": "Missing or incorrect route to destination network",
+        "confidence": 95,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "14",
+        "category": "Routing",
+        "expected_fault": "Missing Return Route",
+        "ai_root_cause": "Missing or incorrect route to destination network",
+        "confidence": 95,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "15",
+        "category": "Routing",
+        "expected_fault": "Wrong Destination Network",
+        "ai_root_cause": "Missing or incorrect route to destination network",
+        "confidence": 95,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "16",
+        "category": "OSPF",
+        "expected_fault": "OSPF Neighbor Failure",
+        "ai_root_cause": "OSPF neighbor adjacency failure",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "17",
+        "category": "OSPF",
+        "expected_fault": "Wrong OSPF Network",
+        "ai_root_cause": "Incorrect OSPF network configuration",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "18",
+        "category": "OSPF",
+        "expected_fault": "OSPF Passive Interface",
+        "ai_root_cause": "OSPF interface is configured as passive",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "19",
+        "category": "ACL",
+        "expected_fault": "ACL Blocks ICMP",
+        "ai_root_cause": "Incorrect ACL configuration",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "20",
+        "category": "ACL",
+        "expected_fault": "ACL Blocks HTTP",
+        "ai_root_cause": "ACL blocks HTTP traffic",
+        "confidence": 94,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "21",
+        "category": "ACL",
+        "expected_fault": "Wrong ACL Source/Destination",
+        "ai_root_cause": "Incorrect ACL configuration",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "22",
+        "category": "ACL",
+        "expected_fault": "Wrong ACL Interface/Direction",
+        "ai_root_cause": "Incorrect ACL configuration",
+        "confidence": 93,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "23",
+        "category": "NAT",
+        "expected_fault": "NAT Inside Missing",
+        "ai_root_cause": "Incorrect NAT pool or ACL configuration",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "24",
+        "category": "NAT",
+        "expected_fault": "NAT Outside Missing",
+        "ai_root_cause": "Incorrect NAT pool or ACL configuration",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "25",
+        "category": "NAT",
+        "expected_fault": "Incorrect NAT Pool/ACL",
+        "ai_root_cause": "Incorrect NAT pool or ACL configuration",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "26",
+        "category": "VLAN",
+        "expected_fault": "Missing VLAN",
+        "ai_root_cause": "Required VLAN is missing",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "27",
+        "category": "VLAN",
+        "expected_fault": "Wrong Access VLAN",
+        "ai_root_cause": "Incorrect VLAN assignment",
+        "confidence": 96,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "28",
+        "category": "Wireless",
+        "expected_fault": "Wrong Wireless SSID",
+        "ai_root_cause": "Incorrect wireless SSID",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "29",
+        "category": "Wireless",
+        "expected_fault": "Wrong Wireless Password",
+        "ai_root_cause": "Incorrect wireless password",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    },
+    {
+        "case_id": "30",
+        "category": "Wireless/VLAN",
+        "expected_fault": "Wrong Wireless VLAN",
+        "ai_root_cause": "Incorrect wireless VLAN configuration",
+        "confidence": 97,
+        "mode": "DEMO",
+        "match": true
+    }
+]
